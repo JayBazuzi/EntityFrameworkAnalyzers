@@ -22,7 +22,7 @@ Roslyn analyzers for Entity Framework Core queries.
 | ENTITY_FRAMEWORK_0009 | `Entity<T>()` lambda parameter should be named after the entity type |
 <!-- endInclude -->
 
-All are `Warning by default, except for `ENTITY_FRAMEWORK_0002` which is `Info` by default because you may prefer to use lazy loading and/or `Include()`. But if your style is to always project your read queries, you can elevate it to `Warning`.
+All are `Warning` by default, except for `ENTITY_FRAMEWORK_0002` which is `Info` by default because you may prefer to use lazy loading and/or `Include()`. But if your style is to always project your read queries, you can elevate it to `Warning`.
 
 ## Method building a query must return `IQueryable<T>`
 
